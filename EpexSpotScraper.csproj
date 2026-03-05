@@ -1,0 +1,48 @@
+<!--
+  =============================================================================
+  PROJECT FILE: EpexSpotScraper.csproj
+  PURPOSE: Playwright Browser Automation
+  =============================================================================
+-->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Target .NET 8.0 framework -->
+    <TargetFramework>net8.0</TargetFramework>
+    
+    <!-- Enable nullable reference types for better code safety -->
+    <Nullable>enable</Nullable>
+    
+    <!-- Enable implicit usings for cleaner code -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    
+    <!-- This is a test project -->
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- =================================================================== -->
+    <!-- PLAYWRIGHT - Browser automation library -->
+    <!-- =================================================================== -->
+    <PackageReference Include="Microsoft.Playwright" Version="1.49.0" />
+    <PackageReference Include="Microsoft.Playwright.NUnit" Version="1.49.0" />
+    
+    <!-- =================================================================== -->
+    <!-- NUNIT - Testing framework -->
+    <!-- =================================================================== -->
+    <PackageReference Include="NUnit" Version="4.2.2" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.6.0" />
+    
+    <!-- =================================================================== -->
+    <!-- COVERLET - Code coverage (optional) -->
+    <!-- =================================================================== -->
+    <PackageReference Include="coverlet.collector" Version="6.0.2" />
+    
+    <!-- =================================================================== -->
+    <!-- TEST SDK - Required for running tests -->
+    <!-- =================================================================== -->
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+  </ItemGroup>
+
+</Project>

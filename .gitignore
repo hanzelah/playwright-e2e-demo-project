@@ -1,0 +1,99 @@
+# =============================================================================
+# .NET
+# =============================================================================
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.log
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+.nuget/
+nuget.exe
+
+# =============================================================================
+# Playwright
+# =============================================================================
+# Playwright browser cache (reinstall with: playwright install)
+.playwright/
+**/.playwright/
+
+# Test results & reports
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+*.trace
+*.webarchive
+
+# =============================================================================
+# Build output / generated
+# =============================================================================
+# Scraper output (CSV files)
+**/Output/
+*.csv
+
+# Code coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# =============================================================================
+# IDE / Editor
+# =============================================================================
+.idea/
+*.rsuser
+.vs/
+.vscode/
+*.swp
+*~
+
+# JetBrains Rider
+.idea.EpexSpotScraper.dir/
+
+# =============================================================================
+# OS
+# =============================================================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =============================================================================
+# Misc
+# =============================================================================
+*.bak
+*.tmp
+.env
+.env.local
+.env.*.local
